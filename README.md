@@ -2,8 +2,12 @@
 
 **Three AI agents read the crypto market, so you don't have to.**
 
+**[Live demo](https://aura-coincap.babyvera2019.workers.dev)** · **[Demo video](https://youtu.be/0117uyn79hY)** ·
+**[DoraHacks BUIDL](https://dorahacks.io/build/51763)** · **[X @AuraCoinCapAI](https://x.com/AuraCoinCapAI)** ·
+**[Proof of live CMC calls](https://aura-coincap.babyvera2019.workers.dev/api/cmc-status)**
+
 AURA CoinCap is a public crypto dashboard built on the **CoinMarketCap API** for the
-*Build with CMC: API Hackathon* (track: **AI Agents and Automation**). It runs as a single
+*Build with CMC: API Hackathon, Round 2* (track: **AI Agents and Automation**). It runs as a single
 **Cloudflare Worker**: live market data, news sentiment and a cross-checked AI market verdict
 on one screen, refreshed automatically by cron triggers.
 
@@ -121,7 +125,7 @@ log.push(callLog(path, r.status, body)); // endpoint, http, cmc_timestamp, error
 ## Develop and test
 
 ```bash
-npm test            # offline tests (Node 18+, no dependencies)
+npm test            # 31 offline tests (Node 18+, no dependencies)
 npx wrangler dev    # local Worker at http://localhost:8787
 ```
 
